@@ -1,255 +1,530 @@
-<!--
-  PENELOPE INC. — GITHUB ORGANIZATION README
-  Repository: Penelope-Inco/.github
-  File:        profile/README.md
-  Instructions: Create a new repository named `.github` inside the Penelope-Inco
-                organization. Place this file at `profile/README.md`. GitHub will
-                automatically render it on the organization's public page.
-  Logo asset:  Upload `penelope-logo.png` to `.github/profile/assets/` and the
-               img src below will resolve correctly.
--->
 
 <div align="center">
 
-<img src="./assets/penelope-logo.png" alt="Penelope Inc." width="210" />
+<img src="./assets/phi-lab-logo.png" alt="Physics Hybrid Integrity Lab" width="180
 
-<br/><br/>
+<div align="center"><img src="./assets/phi-lab-logo.png" alt="Physics Hybrid Integrity Lab" width="180"/>PHYSICS HYBRID INTEGRITY LAB
 
-# PENELOPE INC.
+Aerospace AI & Intelligent Systems
 
-**Aerospace AI & Intelligent Systems**
+Engineering Intelligence for Aerospace Systems.
+
+<br/>"Status" ("https://img.shields.io/badge/Status-Active_R%26D-22c55e?style=for-the-badge&labelColor=0d1b2a" (https://img.shields.io/badge/Status-Active_R%26D-22c55e?style=for-the-badge&labelColor=0d1b2a))
+"Domain" ("https://img.shields.io/badge/Domain-Aerospace_%7C_AI_%7C_Intelligent_Systems-0ea5e9?style=for-the-badge&labelColor=0d1b2a" (https://img.shields.io/badge/Domain-Aerospace_%7C_AI_%7C_Intelligent_Systems-0ea5e9?style=for-the-badge&labelColor=0d1b2a))
+"Location" ("https://img.shields.io/badge/Origin-Nigeria-8b5cf6?style=for-the-badge&labelColor=0d1b2a" (https://img.shields.io/badge/Origin-Nigeria-8b5cf6?style=for-the-badge&labelColor=0d1b2a))
+
+<br/>"Python" ("https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" (https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white))
+"MATLAB" ("https://img.shields.io/badge/MATLAB-0076A8?style=flat-square" (https://img.shields.io/badge/MATLAB-0076A8?style=flat-square))
+"Rust" ("https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust" (https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust))
+"PyTorch" ("https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" (https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white))
+"FastAPI" ("https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" (https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white))
+"Simscape" ("https://img.shields.io/badge/Simscape-Engineering_Simulation-0076A8?style=flat-square" (https://img.shields.io/badge/Simscape-Engineering_Simulation-0076A8?style=flat-square))
+
+</div>---
+
+About PHI-Lab
+
+Physics Hybrid Integrity Lab (PHI-Lab) is an aerospace engineering and intelligent systems research organisation developing advanced technologies for aviation and aerospace applications.
+
+We operate at the intersection of aerospace engineering, physics-informed artificial intelligence, computational modelling, digital twins, simulation, cybersecurity, and real-time intelligent systems.
+
+Our work focuses on translating complex engineering problems into intelligent, testable, and deployable technological systems.
+
+From aircraft component health monitoring and predictive maintenance to intelligent flight control, secure aviation communications, autonomous systems, and emerging aerospace technologies, we develop engineering architectures designed around the physical and operational realities of their respective applications.
+
+Our ambition is to advance the foundations of intelligent, resilient, and increasingly autonomous aerospace infrastructure, with an initial focus on addressing technological gaps across underserved aviation markets.
+
+---
+
+The Engineering Challenges We Address
+
+1. Predictive Integrity
+
+Aircraft maintenance increasingly requires intelligence beyond fixed maintenance intervals.
+
+We investigate physics-informed prognostics, subsystem-level digital twins, fault detection, and predictive health management to improve the understanding of component condition and degradation.
+
+2. Aviation Cyber Resilience
+
+Increasingly connected aircraft and aviation infrastructure introduce complex security requirements.
+
+Our research explores cryptographic identity, secure communications, distributed trust architectures, and physics-informed approaches to aviation cybersecurity.
+
+3. Intelligent Aerospace Infrastructure
+
+The next generation of aerospace systems will require intelligent software, computational infrastructure, autonomous capabilities, and dependable engineering architectures.
+
+We investigate how these technologies can be developed, validated, and deployed in environments with demanding operational and infrastructure constraints.
+
+---
+
+The PHI Technology Suite
+
+PHI — Physics Hybrid Integrity is the underlying technology framework through which we organise our engineering research and development.
+
+Our systems are developed around application-specific architectures, native engineering testbeds, and interoperability considerations.
+
+Technology| Engineering Focus
+🔷 PHI-TWIN| Aerospace digital twins, physics-informed modelling and prognostics
+🔐 PHI-CHAIN| Secure aviation communications and distributed infrastructure
+🏗️ PHI-ARC| Intelligent aerospace system architectures and integration
+🎛️ PHI-CTRL| Intelligent flight control and aircraft control systems
+🧠 PHI-SPIKE| Neuromorphic computing and intelligent systems
+🛡️ PHI-GUARD| Aerospace cybersecurity and infrastructure resilience
+🛰️ PHI-SWARM| Autonomous systems and multi-agent intelligence
+✈️ PHI-FLEET| Fleet intelligence and maintenance technologies
+🚁 PHI-DRONE| UAV simulation and autonomous flight technologies
+
+Individual technologies may exist at different stages of research, simulation, prototyping, and deployment.
+
+---
+
+Core Engineering Programmes
+
+PHI-TWIN — Aerospace Digital Twin Technologies
+
+Developing physics-informed digital twins for aircraft components and subsystems.
+
+Research areas include:
+
+- Aircraft component modelling.
+- Predictive maintenance.
+- Fault detection and classification.
+- Degradation assessment.
+- Physics-informed machine learning.
+- Digital twin integration and visualisation.
+
+Engineering environments include MATLAB, Simulink, Simscape, Python, PyTorch, LightGBM, FastAPI, and PostgreSQL.
+
+PHI-CHAIN — Secure Aviation Infrastructure
+
+Researching cryptographic identity and secure distributed architectures for aviation communications.
+
+Areas of investigation include:
+
+- Aviation datalink security.
+- Cryptographic identity management.
+- Distributed trust architectures.
+- Secure message verification.
+- Physics-informed message validation.
+- Hyperledger Fabric integration.
+
+PHI-CHAIN explores the relationship between aviation communication requirements, cryptographic assurance, and operational resilience.
+
+PHI-CTRL — Intelligent Flight Control
+
+Developing intelligent control architectures and aircraft simulation environments.
+
+Research areas include:
+
+- Aircraft dynamics.
+- Flight control systems.
+- Control optimisation.
+- Fault-aware control.
+- Simulation-based validation.
+- Intelligent control integration.
+
+PHI-SPIKE — Neuromorphic Intelligence
+
+Exploring neuromorphic computing and alternative intelligent architectures for resource-constrained and adaptive systems.
+
+PHI-SWARM — Autonomous Systems
+
+Investigating multi-agent intelligence, autonomous coordination, and distributed decision-making for aerospace applications.
+
+---
+
+Engineering Philosophy
+
+Our development methodology is built around five principles.
+
+01 — Physics Before Prediction
+
+Engineering models must respect the physical systems they represent. We prioritise governing equations, physical constraints, and engineering baselines before introducing machine learning.
+
+02 — Component-Specific Architectures
+
+Different aerospace components present different physical behaviours, failure mechanisms, and operational constraints. We develop architectures appropriate to the engineering problem rather than forcing every application into a generic model.
+
+03 — Native Testbed Validation
+
+Our systems are evaluated within engineering environments appropriate to their applications, including physics-based simulations, aircraft models, computational testbeds, and hardware-in-the-loop environments where available.
+
+04 — Security by Design
+
+Security, integrity, and operational resilience are considered during system architecture and development rather than treated solely as post-development additions.
+
+05 — Deployment-Oriented Engineering
+
+We design our technologies with integration, computational requirements, operational constraints, and real-time deployment considerations in mind.
+
+---
+
+Technology & Research Stack
+
+Engineering Layer| Technologies
+Physics & Simulation| MATLAB, Simulink, Simscape Multibody, OpenFOAM
+Artificial Intelligence| PyTorch, LightGBM, scikit-learn, ONNX
+Systems Engineering| Python, Rust, C/C++
+Backend & APIs| FastAPI, PostgreSQL
+Distributed Infrastructure| Hyperledger Fabric, cryptographic protocols
+Visualisation| PyVista, Grafana
+Autonomous Systems| JSBSim, PX4, FlightGear
+Deployment| Docker, GitHub Actions, cloud and edge infrastructure
+
+Technologies vary by project and application.
+
+---
+
+Research & Engineering Portfolio
+
+Our repositories contain engineering implementations, research artefacts, datasets, simulation environments, and experimental systems.
+
+Explore our organisation's repositories to discover work across:
+
+- Aircraft digital twins.
+- Landing gear health monitoring.
+- Gas turbine and propulsion modelling.
+- Intelligent flight control.
+- Aviation cybersecurity.
+- Autonomous UAV systems.
+- Neuromorphic intelligence.
+- Fleet intelligence.
+- Aerospace simulation and validation.
+
+Research publications, technical demonstrations, datasets, and project-specific documentation are made available where appropriate.
+
+---
+
+Research & Institutional Engagement
+
+PHI-Lab engages with the aerospace engineering and research ecosystem through technical development, academic research, engineering demonstrations, and institutional engagement.
+
+Our work includes participation in aerospace research and technical forums, including AIAA activities.
+
+We welcome discussions with:
+
+- Aerospace manufacturers and suppliers.
+- Airlines and aircraft operators.
+- Maintenance, Repair and Overhaul organisations.
+- Aviation technology companies.
+- Research institutions and universities.
+- Aerospace cybersecurity organisations.
+- Engineering researchers and technical collaborators.
+
+We are particularly interested in collaborations that advance intelligent aviation systems, aerospace digital engineering, and aviation cyber resilience.
+
+---
+
+Leadership
+
+Mohammed Bello Sani
+
+Founder & Chief Aerospace AI Engineer
+Physics Hybrid Integrity Lab
+
+Aerospace systems engineer and researcher working at the intersection of physics, artificial intelligence, simulation, and intelligent aviation systems.
+
+Research interests include:
+
+- Physics-informed artificial intelligence.
+- Aircraft digital twins.
+- Prognostics and Health Management.
+- Aviation cybersecurity.
+- Intelligent flight systems.
+- Aerospace simulation and autonomous systems.
+
+"Personal Portfolio" ("https://smbello.vercel.app" (https://smbello.vercel.app))
+"GitHub" ("https://github.com/Sm-bello" (https://github.com/Sm-bello))
+"LinkedIn" ("https://www.linkedin.com/in/mohammed-bello-sani-369a89284" (https://www.linkedin.com/in/mohammed-bello-sani-369a89284))
+
+---
+
+Work With PHI-Lab
+
+We are interested in engaging with engineers, researchers, institutions, and organisations working to advance aerospace technology.
+
+Whether through technical collaboration, research partnerships, engineering development, or institutional engagement, we welcome conversations around building the next generation of intelligent aerospace systems.
+
+Website: "https://penelope-inc.vercel.app" (https://penelope-inc.vercel.app)
+Email: "penelopeincorporated1@gmail.com" (mailto:penelopeincorporated1@gmail.com)
+LinkedIn: "https://www.linkedin.com/company/penelope-inc/" (https://www.linkedin.com/company/penelope-inc/)
+
+---
+
+<div align="center">PHYSICS HYBRID INTEGRITY LAB
+
+Engineering Intelligence for Aerospace Systems.
+
+Physics-informed. Engineering-driven. Deployment-oriented.
+
+© 2026 Physics Hybrid Integrity Lab
+
+</div>
+
+"/>
+
+PHYSICS HYBRID INTEGRITY LAB
+
+Aerospace AI & Intelligent Systems
+
+Engineering Intelligence for Aerospace Systems.
 
 <br/>
 
-![Status](https://img.shields.io/badge/Status-Active_R%26D-22c55e?style=for-the-badge&labelColor=0d1b2a)
-![Domain](https://img.shields.io/badge/Domain-Aviation_PHM_%7C_Avionics_Security_%7C_Sovereign_AI-0ea5e9?style=for-the-badge&labelColor=0d1b2a)
-![Founded](https://img.shields.io/badge/Founded-Abuja%2C_Nigeria_·_2025-8b5cf6?style=for-the-badge&labelColor=0d1b2a)
+
+\
 
 <br/>
 
-![CS-23](https://img.shields.io/badge/CS--23.473-Compliant-3b82f6?style=flat-square&labelColor=0d1b2a)
-![DO-326A](https://img.shields.io/badge/RTCA_DO--326A-Aligned-3b82f6?style=flat-square&labelColor=0d1b2a)
-![Fabric](https://img.shields.io/badge/Hyperledger_Fabric_2.5-ff6b35?style=flat-square&labelColor=0d1b2a)
-![Rust](https://img.shields.io/badge/Systems_Core-Rust-b7410e?style=flat-square&labelColor=0d1b2a)
-![Physics](https://img.shields.io/badge/AI_Framework-Physics--Informed-6d28d9?style=flat-square&labelColor=0d1b2a)
-![License](https://img.shields.io/badge/License-Proprietary-ef4444?style=flat-square&labelColor=0d1b2a)
+
+
+
+
+\
 
 </div>
 
 ---
 
-<br/>
+About PHI-Lab
 
-## The Problem
+Physics Hybrid Integrity Lab (PHI-Lab) is an aerospace engineering and intelligent systems research organisation developing advanced technologies for aviation and aerospace applications.
 
-> *The next generation of aircraft will not just fly — they will think, authenticate, and self-diagnose in real time. The infrastructure to support that future does not yet exist at scale. Especially not for Africa. We are building it.*
+We operate at the intersection of aerospace engineering, physics-informed artificial intelligence, computational modelling, digital twins, simulation, cybersecurity, and real-time intelligent systems.
 
-<br/>
+Our work focuses on translating complex engineering problems into intelligent, testable, and deployable technological systems.
 
-Global aviation is converging on three hard, unsolved problems that existing primes have not addressed at the system level:
+From aircraft component health monitoring and predictive maintenance to intelligent flight control, secure aviation communications, autonomous systems, and emerging aerospace technologies, we develop engineering architectures designed around the physical and operational realities of their respective applications.
 
-**I. Predictive integrity at the subsystem level.** Current MRO operates on scheduled maintenance intervals derived from fleet-average statistics — not from the actual physical state of the component in front of you. PHM technology exists, but deploying it rigorously requires physics-based models that most operators do not have.
-
-**II. Cryptographic identity in safety-critical datalinks.** ADS-B, ACARS, and CPDLC were designed for transparency, not security. Retrofitting cryptographic identity onto protocols that require plaintext kinematics for TCAS creates a paradox that no deployed system has resolved. The attack surface grows with every new connected node.
-
-**III. AI that a sovereign operator can actually own.** The emerging standard for aviation AI tooling is cloud-dependent, subscription-gated, and governed by a small number of US and European providers. Operators in Africa, Southeast Asia, and the Gulf cannot build defensible aerospace capability on infrastructure they do not control.
-
-Penelope Inc. is an aerospace engineering practice working at the exact intersection of these three problems — grounded in physics, hardened by cryptography, and sovereign by design.
-
-Our target is not to build tools for Airbus or Boeing's supply chain. We are building the **indigenous intelligent aerospace infrastructure layer** for markets the incumbent primes have systematically underserved — starting with Africa, scaling globally.
-
-<br/>
+Our ambition is to advance the foundations of intelligent, resilient, and increasingly autonomous aerospace infrastructure, with an initial focus on addressing technological gaps across underserved aviation markets.
 
 ---
 
-## The PHI Suite
+The Engineering Challenges We Address
 
-**PHI — *Physics Hybrid Integrity*** — is our unified technology framework. Every system we build lives inside this architecture and is designed to interoperate.
+01. Predictive Integrity
 
-<br/>
+Aircraft maintenance increasingly requires intelligence beyond fixed maintenance intervals.
 
-<table>
-  <thead>
-    <tr>
-      <th align="left">🔷 PHI-Twin</th>
-      <th align="left">🔐 PHI-CHAIN</th>
-      <th align="left">🏗 PHI-Arc</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="top"><strong>Physics-Informed Digital Twins</strong></td>
-      <td valign="top"><strong>Blockchain Avionics Security</strong></td>
-      <td valign="top"><strong>Intelligent System Architecture</strong></td>
-    </tr>
-    <tr>
-      <td valign="top">
-        High-fidelity fault detection and prognostic health management for aircraft subsystems. MATLAB/Simscape physics baselines fused with LightGBM and LSTM neural networks. Validated on gas turbine ignition systems and Dornier 228-212 landing gear to CS-23.473. Current production metrics: R² = 0.87 (turbine), 98.74% fault classification accuracy across 11 fault classes. FastAPI microservice with FlightGear UDP bridge. Submitted to IEEE Access and AIAA JAIS.
-      </td>
-      <td valign="top">
-        The first aviation-grade blockchain protocol designed around the <strong>TCAS Paradox</strong> — the structural conflict between ADS-B kinematic transparency and cryptographic identity. Our <strong>Split-Payload Architecture</strong> resolves this with rotating Ghost IDs for plaintext kinematics and Ed25519 ciphertext tokens for node identity, deployed across ADS-B, ADS-C, ACARS, CPDLC, and HEALTH datalinks. A <strong>Physics-Informed Digital Twin Validator (PIDT)</strong> layer filters physically impossible messages from cryptographically valid nodes — catching spoofing that pure cryptographic verification cannot. Built on Hyperledger Fabric 2.5 with GF(2⁸) Shamir (2,3) threshold key management. RTCA DO-326A aligned.
-      </td>
-      <td valign="top">
-        The integration and orchestration layer of the PHI Suite. PHI-Arc defines the system architecture, interface contracts, and deployment patterns that allow PHI-Twin and PHI-CHAIN to operate as a coherent platform — not a collection of isolated research artifacts. This includes microservice mesh, sensor fusion pipelines, hardware abstraction layers, and the operator-facing toolchain from raw sensor stream to maintenance decision. PHI-Arc is where the engineering meets the operator.
-      </td>
-    </tr>
-  </tbody>
-</table>
+We investigate physics-informed prognostics, subsystem-level digital twins, fault detection, and predictive health management to improve the understanding of component condition and degradation.
 
-<br/>
+02. Aviation Cyber Resilience
 
-<details>
-<summary><strong>⚡ Penelope Agent — Sovereign AI Runtime</strong></summary>
+Increasingly connected aircraft and aviation infrastructure introduce complex security requirements.
 
-<br/>
+Our research explores cryptographic identity, secure communications, distributed trust architectures, and physics-informed approaches to aviation cybersecurity.
 
-A Python-based, offline-first AI reasoning engine designed for environments where cloud dependency is a liability. Architecture: multi-provider cloud cascade (Groq → Gemini → Qwen → Mistral → DeepSeek → Cerebras, with local Ollama fallback), hardware soul-lock via GF(2⁸) cryptographic binding, ReAct agentic loop, LLM-based task classification, and physics unit validation. Runs entirely on local hardware. No data leaves the machine by default. Designed for aerospace operators in environments where cloud connectivity cannot be assumed and data sovereignty is non-negotiable.
+03. Intelligent Aerospace Infrastructure
 
-This is what sovereign AI looks like in practice.
+The next generation of aerospace systems will require intelligent software, computational infrastructure, autonomous capabilities, and dependable engineering architectures.
 
-</details>
-
-<br/>
+We investigate how these technologies can be developed, validated, and deployed in environments with demanding operational and infrastructure constraints.
 
 ---
 
-## Engineering Philosophy
+The PHI Technology Suite
 
-We operate by a small number of non-negotiable principles. They are not aspirational values on a wall. They are structural load-bearing constraints on how we build.
+PHI — Physics Hybrid Integrity is the underlying technology framework through which we organise our engineering research and development.
 
-<br/>
+Our systems are developed around application-specific architectures, native engineering testbeds, and interoperability considerations.
 
-**01 — Ground Everything in Physics First**
+Technology| Engineering Focus
+🔷 PHI-TWIN| Aerospace digital twins, physics-informed modelling and prognostics
+🔐 PHI-CHAIN| Secure aviation communications and distributed infrastructure
+🏗️ PHI-ARC| Intelligent aerospace system architectures and integration
+🎛️ PHI-CTRL| Intelligent flight control and aircraft control systems
+🧠 PHI-SPIKE| Neuromorphic computing and intelligent systems
+🛡️ PHI-GUARD| Aerospace cybersecurity and infrastructure resilience
+🛰️ PHI-SWARM| Autonomous systems and multi-agent intelligence
+✈️ PHI-FLEET| Fleet intelligence and maintenance technologies
+🚁 PHI-DRONE| UAV simulation and autonomous flight technologies
 
-Before any model is trained, the governing equations must be correct. We build ODE-based MATLAB simulators before we build neural networks. Synthetic data is validated against known thermodynamics and structural mechanics. We do not use ML to paper over a physics deficit.
-
-**02 — Security Is a Design Input, Not a Post-Hoc Feature**
-
-Every system we design is threat-modeled before the first line of code. RTCA DO-326A is not a compliance checklist we reference in documentation — it is a constraint we design around from day zero. The TCAS Paradox exists because security was bolted on. We resolve it architecturally.
-
-**03 — Sovereignty Is a First-Class Requirement**
-
-We do not build systems that require a US or European cloud provider to function. Offline-first. Local-first. Hardware-bound where appropriate. This is not a technical preference — it is a strategic requirement for any operator who intends to own their own aerospace capability.
-
-**04 — Ship Working Systems, Not Just Papers**
-
-Research without a deployable artifact is incomplete. Every project at Penelope Inc. produces a running system: a compiled binary, a live API, a functioning blockchain node, or a deployed desktop application. Publications follow the product. Not the other way around.
-
-**05 — Depth Is the Moat**
-
-We go very deep on a small number of problems. We do not pivot with trends. We are building at the layer where physics, cryptography, and systems engineering must all be simultaneously correct — and that requires patience and precision that cannot be shortcut.
-
-<br/>
+Individual technologies may exist at different stages of research, simulation, prototyping, and deployment.
 
 ---
 
-## Technology Stack
+Core Engineering Programmes
+
+PHI-TWIN — Aerospace Digital Twin Technologies
+
+Developing physics-informed digital twins for aircraft components and subsystems.
+
+Research areas include:
+
+- Aircraft component modelling.
+- Predictive maintenance.
+- Fault detection and classification.
+- Degradation assessment.
+- Physics-informed machine learning.
+- Digital twin integration and visualisation.
+
+Engineering environments include MATLAB, Simulink, Simscape, Python, PyTorch, LightGBM, FastAPI, and PostgreSQL.
+
+PHI-CHAIN — Secure Aviation Infrastructure
+
+Researching cryptographic identity and secure distributed architectures for aviation communications.
+
+Areas of investigation include:
+
+- Aviation datalink security.
+- Cryptographic identity management.
+- Distributed trust architectures.
+- Secure message verification.
+- Physics-informed message validation.
+- Hyperledger Fabric integration.
+
+PHI-CHAIN explores the relationship between aviation communication requirements, cryptographic assurance, and operational resilience.
+
+PHI-CTRL — Intelligent Flight Control
+
+Developing intelligent control architectures and aircraft simulation environments.
+
+Research areas include:
+
+- Aircraft dynamics.
+- Flight control systems.
+- Control optimisation.
+- Fault-aware control.
+- Simulation-based validation.
+- Intelligent control integration.
+
+PHI-SPIKE — Neuromorphic Intelligence
+
+Exploring neuromorphic computing and alternative intelligent architectures for resource-constrained and adaptive systems.
+
+PHI-SWARM — Autonomous Systems
+
+Investigating multi-agent intelligence, autonomous coordination, and distributed decision-making for aerospace applications.
+
+---
+
+Engineering Philosophy
+
+Our development methodology is built around five principles.
+
+01 — Physics Before Prediction
+
+Engineering models must respect the physical systems they represent. We prioritise governing equations, physical constraints, and engineering baselines before introducing machine learning.
+
+02 — Component-Specific Architectures
+
+Different aerospace components present different physical behaviours, failure mechanisms, and operational constraints. We develop architectures appropriate to the engineering problem rather than forcing every application into a generic model.
+
+03 — Native Testbed Validation
+
+Our systems are evaluated within engineering environments appropriate to their applications, including physics-based simulations, aircraft models, computational testbeds, and hardware-in-the-loop environments where available.
+
+04 — Security by Design
+
+Security, integrity, and operational resilience are considered during system architecture and development rather than treated solely as post-development additions.
+
+05 — Deployment-Oriented Engineering
+
+We design our technologies with integration, computational requirements, operational constraints, and real-time deployment considerations in mind.
+
+---
+
+Technology & Research Stack
+
+Engineering Layer| Technologies
+Physics & Simulation| MATLAB, Simulink, Simscape Multibody, OpenFOAM
+Artificial Intelligence| PyTorch, LightGBM, scikit-learn, ONNX
+Systems Engineering| Python, Rust, C/C++
+Backend & APIs| FastAPI, PostgreSQL
+Distributed Infrastructure| Hyperledger Fabric, cryptographic protocols
+Visualisation| PyVista, Grafana
+Autonomous Systems| JSBSim, PX4, FlightGear
+Deployment| Docker, GitHub Actions, cloud and edge infrastructure
+
+Technologies vary by project and application.
+
+---
+
+Research & Engineering Portfolio
+
+Our repositories contain engineering implementations, research artefacts, datasets, simulation environments, and experimental systems.
+
+Explore our organisation's repositories to discover work across:
+
+- Aircraft digital twins.
+- Landing gear health monitoring.
+- Gas turbine and propulsion modelling.
+- Intelligent flight control.
+- Aviation cybersecurity.
+- Autonomous UAV systems.
+- Neuromorphic intelligence.
+- Fleet intelligence.
+- Aerospace simulation and validation.
+
+Research publications, technical demonstrations, datasets, and project-specific documentation are made available where appropriate.
+
+---
+
+Research & Institutional Engagement
+
+PHI-Lab engages with the aerospace engineering and research ecosystem through technical development, academic research, engineering demonstrations, and institutional engagement.
+
+Our work includes participation in aerospace research and technical forums, including AIAA activities.
+
+We welcome discussions with:
+
+- Aerospace manufacturers and suppliers.
+- Airlines and aircraft operators.
+- Maintenance, Repair and Overhaul organisations.
+- Aviation technology companies.
+- Research institutions and universities.
+- Aerospace cybersecurity organisations.
+- Engineering researchers and technical collaborators.
+
+We are particularly interested in collaborations that advance intelligent aviation systems, aerospace digital engineering, and aviation cyber resilience.
+
+---
+
+Leadership
+
+Mohammed Bello Sani
+
+Founder & Chief Aerospace AI Engineer
+Physics Hybrid Integrity Lab
+
+Aerospace systems engineer and researcher working at the intersection of physics, artificial intelligence, simulation, and intelligent aviation systems.
+
+Research interests include:
+
+- Physics-informed artificial intelligence.
+- Aircraft digital twins.
+- Prognostics and Health Management.
+- Aviation cybersecurity.
+- Intelligent flight systems.
+- Aerospace simulation and autonomous systems.
+
+"Personal Portfolio" (https://smbello.vercel.app)
+"GitHub" (https://github.com/Sm-bello)
+"LinkedIn" (https://www.linkedin.com/in/mohammed-bello-sani-369a89284)
+
+---
+
+Work With PHI-Lab
+
+We are interested in engaging with engineers, researchers, institutions, and organisations working to advance aerospace technology.
+
+Whether through technical collaboration, research partnerships, engineering development, or institutional engagement, we welcome conversations around building the next generation of intelligent aerospace systems.
+
+Website: "https://penelope-inc.vercel.app" (https://penelope-inc.vercel.app)
+Email: "penelopeincorporated1@gmail.com" (mailto:penelopeincorporated1@gmail.com)
+LinkedIn: "https://www.linkedin.com/company/penelope-inc/" (https://www.linkedin.com/company/penelope-inc/)
+
+---
 
 <div align="center">
 
-| Layer | Technologies |
-|:---|:---|
-| **Physics & Simulation** | MATLAB R2024b, Simscape Multibody, OpenFOAM v2406 |
-| **Machine Learning** | PyTorch, LightGBM, scikit-learn, ONNX Runtime, CVAE |
-| **Systems Core** | Rust 1.96, Tauri v2, C/C++ |
-| **Backend & APIs** | Python 3.12, FastAPI, PostgreSQL, PocketBase |
-| **Blockchain** | Hyperledger Fabric 2.5, Ed25519, GF(2⁸) Shamir (2,3) threshold |
-| **Desktop & UI** | Tauri v2, React 19, TypeScript |
-| **AI Runtime** | Whisper (offline STT), ONNX, Ollama local inference |
-| **Data & Research** | HuggingFace Datasets, Kaggle, LaTeX (AIAA class) |
-| **Deployment** | Docker, Fly.io, Vercel, GitHub Actions CI/CD |
-| **Standards** | CS-23.473 · RTCA DO-326A · AIAA manuscript standards |
+PHYSICS HYBRID INTEGRITY LAB
 
-</div>
+Engineering Intelligence for Aerospace Systems.
 
-<br/>
+Physics-informed. Engineering-driven. Deployment-oriented.
 
----
-
-## Active Research Pipeline
-
-<div align="center">
-
-| Project | Target Venue | Status |
-|:---|:---|:---:|
-| Physics-Consistent CVAE for RDE CFD Spatiotemporal Data Augmentation | AIAA SciTech Forum 2027 | 🟡 In Preparation |
-| PHI-CHAIN: Split-Payload Blockchain Architecture for Avionics Cybersecurity | AIAA SciTech Forum 2027 | 🟡 Abstract Phase |
-| Gas Turbine Ignition Digital Twin with Physics-Informed PHM | IEEE Access | 🔵 Under Revision |
-| Landing Gear PHM — Dornier 228-212, CS-23 Compliant | AIAA JAIS · NIGERCON 2026 | 🟠 Under Review |
-| RDE-72: Synthetic CFD Dataset (72 fields, 10.57967/hf/8884) | HuggingFace · Kaggle | ✅ Published |
-
-</div>
-
-<br/>
-
----
-
-## Founder
-
-<table>
-  <tr>
-    <td valign="top" width="70%">
-      <strong>Mohammed Bello Sani</strong><br/>
-      Aerospace Engineering, Air Force Institute of Technology — Kaduna, Nigeria<br/>
-      Incoming M.Sc. — Smart Aviation Center, Beihang University (Hangzhou Innovation Institute)<br/>
-      Supervisor: Prof. Hu Yang · Focus: Digital Twin-Based Intelligent Maintenance<br/><br/>
-      Research identity: <em>Aviation Digital Engineering & Intelligent Systems</em> — spanning PHM, physics-informed digital twins, avionics cybersecurity, and sovereign AI. Peer reviewer, AIAA JAIS. AIAA student member.<br/><br/>
-      <a href="https://github.com/Sm-bello">github.com/Sm-bello</a> · <a href="https://smbello.vercel.app">smbello.vercel.app</a>
-    </td>
-    <td valign="top" align="center" width="30%">
-      <img src="https://github.com/Sm-bello.png" width="90" style="border-radius: 50%;" /><br/>
-      <sub>@Sm-bello</sub>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
----
-
-## Work With Us
-
-Penelope Inc. is not a startup looking for warm bodies. We are looking for **builders who think in systems** — engineers who can hold physics, software architecture, and adversarial security simultaneously, and who ship things that work in the real world.
-
-If you are:
-
-- A **controls, systems, or structures engineer** who wants to apply real physical models to PHM problems — not toy datasets
-- A **cryptographer or security researcher** who cares about aviation-grade threat modeling and has thought about the limits of ADS-B security
-- A **Rust or Python engineer** who wants to build production aerospace software, not proof-of-concept demos
-- A **researcher** interested in physics-informed ML, CFD augmentation, or fault detection on real subsystem data
-- An **investor or institution** seeking early exposure to indigenous African deep-tech aerospace infrastructure
-
-...then we should have a conversation.
-
-We collaborate openly on research and selectively on product development. Pull requests on open components are welcome. Proposals for collaboration on PHI Suite development should come through direct contact.
-
-<br/>
-
----
-
-<div align="center">
-
-## Get in Touch
-
-📧 **[penelopeincorporated1@gmail.com](mailto:contact@penelope-inc.io)**
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-Penelope--Inco-181717?style=flat-square&logo=github)](https://github.com/Penelope-Inco)
-[![Portfolio](https://img.shields.io/badge/Portfolio-smbello.vercel.app-0ea5e9?style=flat-square)](https://smbello.vercel.app)
-[![HuggingFace](https://img.shields.io/badge/HuggingFace-SM--Bello-ff9d00?style=flat-square&logo=huggingface&logoColor=white)](https://huggingface.co/SM-Bello)
-
-<br/>
-
----
-
-*"We are building the aerospace intelligence infrastructure that Africa — and the world — will need for the next half-century. The physics is understood. The cryptography is proven. The only question remaining is execution."*
-
-**— Mohammed Bello Sani, Founder, Penelope Inc.**
-
-<br/>
-
-<sub>© 2025 Penelope Inc. · Aerospace AI & Intelligent Systems · Abuja, Nigeria</sub>
-<sub>Physics Hybrid Integrity (PHI) · PHI-Twin · PHI-CHAIN · PHI-Arc · Penelope Agent</sub>
+© 2026 Physics Hybrid Integrity Lab
 
 </div>
